@@ -1,0 +1,4 @@
+repository "Prototype of Archipelago/Prototype of Archipelago@18968230927241@cloud"
+  path "/"
+    br "/main"
+    co "/main"
